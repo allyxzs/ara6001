@@ -1,0 +1,10 @@
+name: ara6001
+version: 0.1.0
+authors:
+  - allyxzs
+description: "My Neighborhood Planner — Personal map of the neighborhood and landmarks (ARA 6001, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6001:
+    main: src/main.cr
